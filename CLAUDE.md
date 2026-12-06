@@ -5,9 +5,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## What this repository is
 
 The personal site of Md Samiul Islam, served by GitHub Pages at `https://www.cosmicray001.com`
-(see `CNAME`). It is a single self-contained resume page, copied from
-`~/Documents/resume/site/` — edit it there and copy it over, or edit it here and copy it back,
-so the two stay in step.
+(see `CNAME`). It is a single self-contained resume page, and this repo is its only source:
+edit the files here directly.
 
 - `index.html` — the whole site: inline CSS and JS, Google Fonts (Nunito, Spectral) loaded from
   the CDN, a system/light/dark theme toggle saved in `localStorage`, and a PDF download button.
@@ -15,13 +14,6 @@ so the two stay in step.
 - `CNAME` — custom domain. `.nojekyll` — stops GitHub Pages running Jekyll; keep it.
 
 There is no build step, no package manager and no tests.
-
-## Deploy risk
-
-Older commits are `deploy: cosmicray001/<source-repo>@<sha>` — CI in a separate private Hugo
-repo (`cosmicray001/new_project`, earlier `cosmicray001/portefeuille`) used to push built output
-here. If that workflow runs again it will overwrite this resume page with the old Hugo site.
-Disable or delete that deploy workflow.
 
 ## Previewing
 
